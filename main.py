@@ -5,7 +5,7 @@ import time
 TOKEN = "8795347700:AAFtKtA44_pvuoW_vW4HMaSIB9PsSz_sAeg"  # ← BU YERGA O'Z TOKENINGIZNI QO'YING!
 LINK = "https://telegra.ph/Kerak-b%D1%9Eladigan-telefon-ra%D2%9Bamlari-02-24"  # ← BU YERGA O'Z LINKINGIZNI QO'YING!
 
-KEYWORDS = ['tel', 'nomer', 'nomeri', 'contact', 'telefoni', 'raqam', 'raqami']
+KEYWORDS = ['tel', 'telefon', 'telefoni', 'nomer', 'nomeri', 'contact', 'raqam', 'raqami']
 # ===============================================
 
 bot = telebot.TeleBot(TOKEN)
